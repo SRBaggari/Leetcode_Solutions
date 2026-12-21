@@ -28,6 +28,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/SRBaggari/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/SRBaggari/Leetcode_Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/SRBaggari/Leetcode_Solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/SRBaggari/Leetcode_Solutions/tree/master/0012-integer-to-roman) |
 | [0050-powx-n](https://github.com/SRBaggari/Leetcode_Solutions/tree/master/0050-powx-n) |
